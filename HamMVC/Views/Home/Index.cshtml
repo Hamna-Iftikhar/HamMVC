@@ -1,0 +1,24 @@
+﻿@{
+    ViewData["Title"] = "Home Page";
+}
+
+<div class="text-center">
+    <h1 class="display-4">Welcome</h1>
+    <br/>
+    @ViewData["Message"]
+    <br/>
+    @ViewData["DateToday"]
+    <br/>
+    <br />
+    @*Use array  and type caste it with (string[])*@
+    @{
+        foreach (var item in (string[])ViewData["Names"])
+        {
+            <h6>@item</h6>
+		}
+    }
+
+    @*<p>Learn about <a href="https://learn.microsoft.com/aspnet/core">building Web apps with ASP.NET Core</a>.</p>*@
+</div>
+            
+            

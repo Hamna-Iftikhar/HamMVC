@@ -1,0 +1,130 @@
+﻿@{
+    ViewData["Title"] = "Privacy Policy";
+	var students = ViewData["StudentsList"] as List<StudentsModel>;
+}
+<h1>@ViewData["Title"]</h1>
+<br/>
+<h6>@ViewBag.Message</h6>
+<br/>
+@TempData["Info"]
+<br />
+<br />
+<br />
+<br/>
+
+<table>
+<body style="margin:0; font-family: 'Segoe UI', Roboto, Arial, sans-serif; background:#f3f5f7;">
+
+    <!-- Card container -->
+    <div style="
+    max-width:640px;
+    margin:48px auto;
+    background:#ffffff;
+    border-radius:12px;
+    box-shadow:0 10px 25px rgba(17,24,39,0.08);
+    padding:22px;
+    border:1px solid rgba(16,24,40,0.04);
+  ">
+        <!-- Title row -->
+        <div style="display:flex; align-items:center; justify-content:space-between; margin-bottom:18px;">
+            <h2 style="margin:0; font-size:20px; letter-spacing:0.2px; color:#111827;">Students</h2>
+            <div style="font-size:13px; color:#6b7280;">5 records</div>
+        </div>
+
+        <!-- Header (column labels) -->
+        <div style="
+      display:flex;
+      padding:10px 12px;
+      font-weight:700;
+      color:#111827;
+      border-radius:8px;
+      background:linear-gradient(90deg, rgba(99,102,241,0.06), rgba(236,72,153,0.02));
+      margin-bottom:10px;
+      align-items:center;
+    ">
+            <div style="flex:0 0 92px; text-align:left; padding-left:6px;">RollNo</div>
+            <div style="flex:1; text-align:left; padding-left:8px;">Name</div>
+            <div style="flex:0 0 90px; text-align:right; padding-right:6px;">Standard</div>
+        </div>
+
+        <!-- Data rows: each row is a flex container. inline background + hover using onmouseover/out -->
+        <div style="border-radius:8px; overflow:hidden;">
+            <div style="display:flex; padding:14px 12px; align-items:center; background:#ffffff; border-bottom:1px solid rgba(15,23,42,0.04);"
+                 onmouseover="this.style.background='#fbfbff'; this.style.transform='translateX(4px)'; this.style.transition='all .18s ease';"
+                 onmouseout="this.style.background=''; this.style.transform='';">
+                <div style="flex:0 0 92px; font-size:18px; color:#111827; padding-left:6px;">101</div>
+                <div style="flex:1; font-size:18px; color:#374151; padding-left:8px;">Hamna</div>
+                <div style="flex:0 0 90px; text-align:right; font-size:16px; color:#6b7280; padding-right:6px;">5th</div>
+            </div>
+
+            <div style="display:flex; padding:14px 12px; align-items:center; background:#f9fafb; border-bottom:1px solid rgba(15,23,42,0.04);"
+                 onmouseover="this.style.background='#fbfbff'; this.style.transform='translateX(4px)'; this.style.transition='all .18s ease';"
+                 onmouseout="this.style.background='#f9fafb'; this.style.transform='';">
+                <div style="flex:0 0 92px; font-size:18px; color:#111827; padding-left:6px;">102</div>
+                <div style="flex:1; font-size:18px; color:#374151; padding-left:8px;">Aisha</div>
+                <div style="flex:0 0 90px; text-align:right; font-size:16px; color:#6b7280; padding-right:6px;">6th</div>
+            </div>
+
+            <div style="display:flex; padding:14px 12px; align-items:center; background:#ffffff; border-bottom:1px solid rgba(15,23,42,0.04);"
+                 onmouseover="this.style.background='#fbfbff'; this.style.transform='translateX(4px)'; this.style.transition='all .18s ease';"
+                 onmouseout="this.style.background=''; this.style.transform='';">
+                <div style="flex:0 0 92px; font-size:18px; color:#111827; padding-left:6px;">103</div>
+                <div style="flex:1; font-size:18px; color:#374151; padding-left:8px;">Hina</div>
+                <div style="flex:0 0 90px; text-align:right; font-size:16px; color:#6b7280; padding-right:6px;">7th</div>
+            </div>
+
+            <div style="display:flex; padding:14px 12px; align-items:center; background:#f9fafb; border-bottom:1px solid rgba(15,23,42,0.04);"
+                 onmouseover="this.style.background='#fbfbff'; this.style.transform='translateX(4px)'; this.style.transition='all .18s ease';"
+                 onmouseout="this.style.background='#f9fafb'; this.style.transform='';">
+                <div style="flex:0 0 92px; font-size:18px; color:#111827; padding-left:6px;">104</div>
+                <div style="flex:1; font-size:18px; color:#374151; padding-left:8px;">Bakhz</div>
+                <div style="flex:0 0 90px; text-align:right; font-size:16px; color:#6b7280; padding-right:6px;">8th</div>
+            </div>
+
+            <div style="display:flex; padding:14px 12px; align-items:center; background:#ffffff;"
+                 onmouseover="this.style.background='#fbfbff'; this.style.transform='translateX(4px)'; this.style.transition='all .18s ease';"
+                 onmouseout="this.style.background=''; this.style.transform='';">
+                <div style="flex:0 0 92px; font-size:18px; color:#111827; padding-left:6px;">105</div>
+                <div style="flex:1; font-size:18px; color:#374151; padding-left:8px;">Nehu</div>
+                <div style="flex:0 0 90px; text-align:right; font-size:16px; color:#6b7280; padding-right:6px;">9th</div>
+            </div>
+        </div>
+
+        <!-- Footer small note -->
+        <div style="margin-top:14px; font-size:12px; color:#9ca3af; text-align:right;">
+            © 2025 - HamMVC
+        </div>
+    </div>
+
+</body>
+</table>
+
+
+
+
+
+
+
+@*<div class="table-container">
+<table>
+	
+		<tr>
+			<th>RollNo</th>
+			<th>Name</th>
+			<th>Standard</th>
+			
+		</tr>
+	
+	
+		@foreach (var stud in students)
+		{
+			<tr>
+				<td>@stud.RollNo</td>
+				<td>@stud.Name</td>
+				<td>@stud.Standard</td>
+				
+			</tr>
+		}
+	
+	</table>
+	</div>*@
